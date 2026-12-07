@@ -1,8 +1,8 @@
 {
   "channel": "beta",
-  "version": "0.1.49",
-  "full": "0.1.49-beta",
-  "downloadUrl": "https://github.com/SmartehSW/xeye3-releases/releases/download/v0.1.49-beta/xEye.3.0.-.0.1.49-beta.exe",
-  "notes": "xEye 3.0 0.1.49-beta",
-  "sha256": "3dd9f0f86310792a03d96b66f50b975a4de9f919ec1b1bad2185e8cfbec6a527"
+  "version": "0.1.50",
+  "full": "0.1.50-beta",
+  "downloadUrl": "https://github.com/SmartehSW/xeye3-releases/releases/download/v0.1.50-beta/xEye.3.0.-.0.1.50-beta.exe",
+  "notes": "xEye 3.0 0.1.50-beta",
+  "sha256": "7cf69e22b392ee4e69158f4b6385af64ac58b4276290cf53f39862efd46a0561"
 }
